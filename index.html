@@ -18,7 +18,7 @@ iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:none;backg
 <button id="go" type="submit">Open portal</button><div class="err" id="err"></div></form></div>
 <iframe id="app" title="Portal"></iframe>
 <script>
-const CFG = {"salt": "xJ63LbtxHA07HrHj4zWsxw==", "iter": 600000, "mid": "c5ccdca9fafe54fbec4eaf57", "check": "a82282924290de1aa5b71a10"};
+const CFG = {"salt": "nQYj4yEybqFW9NJr5wsCKg==", "iter": 600000, "mid": "c0ac39e4d9b386db4fb9da1f", "check": "faa51db7cef544255f8ed0b0"};
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 async function derive(pw) {
   const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveBits"]);
